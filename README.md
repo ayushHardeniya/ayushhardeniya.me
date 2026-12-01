@@ -38,7 +38,7 @@ feel free to [open an issue here](https://github.com/ayushHardeniya/ayushhardeni
 
 ## copyright
 
-© 2026 Ayush Hardeniya. All rights reserved.
+© 2026 ayushHardeniya. All rights reserved.
 
 This repository contains the source for my personal portfolio and engineering
 website. Please don't reuse, redistribute, or copy the site or its content

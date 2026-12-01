@@ -5,7 +5,7 @@ export async function GET(context) {
   const posts = await getCollection("blog");
 
   return rss({
-    title: "Ayush Hardeniya",
+    title: "ayushHardeniya",
     description:
       "Writing about Linux, systems, and what I learn building software.",
     site: context.site,
