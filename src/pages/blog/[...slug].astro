@@ -19,7 +19,7 @@ const readTime = Math.max(1, Math.ceil(words / 200));
 
 <Base title={post.data.title} description={post.data.description}>
   <div style="margin-bottom:2.5rem">
-    <h1 style="color:var(--green,#33ff33);margin:0 0 8px 0;text-transform:lowercase;font-size:1.8rem">
+    <h1 style="color:var(--green,#13B00C);margin:0 0 8px 0;text-transform:lowercase;font-size:1.8rem">
       {post.data.title}
     </h1>
     <p style="color:var(--muted,#777);font-size:13px;margin:0">
@@ -40,7 +40,7 @@ const readTime = Math.max(1, Math.ceil(words / 200));
     color: #ccc;
   }
   .blog-content :global(h2) {
-    color: var(--green, #33ff33);
+    color: var(--green, #13B00C);
     font-size: 1.35rem;
     font-weight: 700;
     text-transform: lowercase;
@@ -48,7 +48,7 @@ const readTime = Math.max(1, Math.ceil(words / 200));
     margin-bottom: 0.6em;
   }
   .blog-content :global(h3) {
-    color: var(--green, #33ff33);
+    color: var(--green, #13B00C);
     font-size: 1.1rem;
     font-weight: 600;
     text-transform: lowercase;
@@ -57,5 +57,32 @@ const readTime = Math.max(1, Math.ceil(words / 200));
   .blog-content :global(p) {
     margin: 1.2em 0;
     max-width: 100%;
+  }
+  .blog-content :global(img) {
+    max-width: 100%;
+    height: auto;
+  }
+  .blog-content :global(:not(pre) > code) {
+    padding: 0.1em 0.35em;
+    background: #161616;
+    border: 1px solid var(--border, #343434);
+    border-radius: 3px;
+    font-size: 0.9em;
+  }
+  .blog-content :global(table) {
+    width: 100%;
+    margin: 1.5em 0;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  .blog-content :global(th),
+  .blog-content :global(td) {
+    padding: 8px 12px;
+    border: 1px solid var(--border, #343434);
+    text-align: left;
+  }
+  .blog-content :global(th) {
+    background: #161616;
+    font-weight: 600;
   }
 </style>
